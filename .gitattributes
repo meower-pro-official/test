@@ -1,0 +1,2 @@
+# Replace .mylang with your extension, and JSON with your chosen language
+*.aglnp linguist-language=Vue
